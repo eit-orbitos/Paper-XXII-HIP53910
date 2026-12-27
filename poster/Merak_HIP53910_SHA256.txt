@@ -1,0 +1,15 @@
+# Merak | HIP 53910 | Paper XXII • Figure 10
+# Source preprint DOI: https://doi.org/10.5281/zenodo.25671217
+# Source authors: Toni Mladenovski and Mihail Mladenski, EIT Networks LLC
+# Poster and animation DOI: https://doi.org/10.5281/zenodo.25671994
+# Toni Mladenovski: https://orcid.org/0009-0009-8343-662X
+# Project: https://github.com/eit-orbitos/Paper-XXII-HIP53910/tree/main/poster
+# Preprint PDF SHA-256: ec9d8b89c716b5597e45dd80c7094f64d681b978cbbc68ec828d549a76d4d466
+# Journal manuscript PDF SHA-256: 9bb4818d1e17d354805508a2576026ac1eed6950ec0980d2f04cf6803a10321b
+# HST J8GI05F0Q raw FITS SHA-256: 5b2eee3221aa7c614813c5d52f83a0d460c99c364a0642417c58620e06efd569
+# HST O8RU5TTKQ raw FITS SHA-256: c7b3cfe3395920f3df2efdf04a2857a8603b425a5e2d3d0966f9a103f05c3442
+# Poster files in this folder. Run sha256sum -c Merak_HIP53910_SHA256.txt
+d43c518e4b7a5831678d5cf4d7a1e29e52b191327b7aec097b56ccfc0fbaa1a3  Merak_HIP53910_Hologram.html
+100b79a4e55e343f2244097c8c40147ad40e49d387fe3b456ae46b13940825dd  Merak_HIP53910_Hologram.mp4
+704a55fbd5683735f21e6ec2b7579ed936b89e754302fbaa3cee90efb7967472  Merak_HIP53910_A2.pdf
+54d0d64fbc60ee650954f6b7efcfa4693c95bb794256cf7557e5fe5c68269742  Merak_HIP53910_Poster.png
